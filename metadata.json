@@ -1,0 +1,7 @@
+{
+  "name": "Global English Learning",
+  "description": "A comprehensive, AI-powered English learning companion. Features personalized study roadmaps, an interactive AI tutor, and text-to-speech pronunciation practice using Gemini 2.5.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
